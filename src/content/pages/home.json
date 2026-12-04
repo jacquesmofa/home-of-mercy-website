@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "kicker": "Home of Mercy · Brampton",
+    "title": "An open door",
+    "text": "Food on the table, programs for every generation and people who make you feel at home. Whoever you are, wherever you're from, come in.",
+    "image": "https://images.pexels.com/photos/6647050/pexels-photo-6647050.jpeg",
+    "imageAlt": "Volunteers chatting warmly with an older woman in a community kitchen",
+    "primary": {
+      "label": "Explore our programs",
+      "to": "/programs"
+    },
+    "secondary": {
+      "label": "Get help today",
+      "to": "/get-help"
+    },
+    "titleAccent": "for every neighbour.",
+    "mat": "Come in. You're welcome here."
+  },
+  "promise": {
+    "heading": "Our promise",
+    "items": [
+      {
+        "title": "Welcome",
+        "text": "Everyone who knocks is received with warmth, without judgement."
+      },
+      {
+        "title": "Dignity",
+        "text": "Help is given the way we would want it for our own family."
+      },
+      {
+        "title": "Next steps",
+        "text": "We meet today's need and walk with you toward tomorrow."
+      }
+    ]
+  },
+  "food": {
+    "kicker": "Mercy Table",
+    "heading": "A seat at the table for everyone.",
+    "text": "Our food program shares groceries, fresh produce and warm meals with families, seniors and newcomers across Brampton, with no questions that take away anyone's dignity.",
+    "image": "https://images.pexels.com/photos/6995301/pexels-photo-6995301.jpeg",
+    "imageAlt": "A volunteer handing a meal to a neighbour at a community food table",
+    "points": [
+      "Grocery hampers with staples and fresh food",
+      "Warm community meals",
+      "Culturally familiar foods when we have them",
+      "Delivery for seniors who can't come in"
+    ],
+    "cta": {
+      "label": "How Mercy Table works",
+      "to": "/mercy-table"
+    }
+  },
+  "services": {
+    "kicker": "Programs",
+    "heading": "Nine programs, one open door",
+    "link": "All programs"
+  },
+  "story": {
+    "quoteMark": "“",
+    "text": "Mercy isn't something we keep. It's a door we hold open, so the next person can walk through.",
+    "attribution": "The Home of Mercy way"
+  },
+  "gallery": {
+    "kicker": "Life at Home of Mercy",
+    "heading": "Moments at our table",
+    "link": "View the gallery"
+  },
+  "invite": {
+    "heading": "Hold the door for someone.",
+    "text": "Volunteer at the Mercy Table, mentor a young person, visit a senior, donate or bring your organization in as a partner.",
+    "primary": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    },
+    "secondary": {
+      "label": "I need help",
+      "to": "/get-help"
+    }
+  }
+}

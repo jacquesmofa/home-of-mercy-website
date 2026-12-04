@@ -1,0 +1,63 @@
+{
+  "site": {
+    "name": "Home of Mercy Community Development",
+    "short": "Home of Mercy",
+    "url": "https://homeofmercycommunitydevelopment.com",
+    "description": "Home of Mercy Community Development: an open door in Brampton with the Mercy Table food program and programs for youth, women, seniors, wellness, culture and newcomers.",
+    "image": "https://images.pexels.com/photos/6647050/pexels-photo-6647050.jpeg",
+    "imageAlt": "Volunteers chatting warmly with an older woman in a community kitchen",
+    "locale": "en_CA"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Home of Mercy Community Development | Brampton",
+      "description": "An open door in Brampton: the Mercy Table food program and programs for youth, women, seniors, wellness, culture and newcomers."
+    },
+    {
+      "path": "/about",
+      "title": "About Us | Home of Mercy Community Development",
+      "description": "Who we are: a Brampton community organization with an open door for families, youth, women, seniors and newcomers.",
+      "image": "https://images.pexels.com/photos/4920883/pexels-photo-4920883.jpeg"
+    },
+    {
+      "path": "/programs",
+      "title": "Programs | Mercy Table, Youth, Women, Seniors | Home of Mercy",
+      "description": "Nine programs: Mercy Table, Mercy Rising Youth, Graceful Strength, Mercy Women in Tech, Silver Mercy Connect, Hand in Hand and more.",
+      "image": "https://images.pexels.com/photos/7219363/pexels-photo-7219363.jpeg"
+    },
+    {
+      "path": "/mercy-table",
+      "title": "Mercy Table: Food Program in Brampton | Home of Mercy",
+      "description": "Groceries, fresh produce and warm community meals shared with dignity. How to get food and how to help stock the Mercy Table.",
+      "image": "https://images.pexels.com/photos/6646987/pexels-photo-6646987.jpeg"
+    },
+    {
+      "path": "/get-involved",
+      "title": "Volunteer, Donate or Partner | Home of Mercy",
+      "description": "Volunteer at the Mercy Table, mentor youth, visit seniors, donate or partner with Home of Mercy Community Development in Brampton.",
+      "image": "https://images.pexels.com/photos/6995247/pexels-photo-6995247.jpeg"
+    },
+    {
+      "path": "/get-help",
+      "title": "Get Help Today | Home of Mercy Community Development",
+      "description": "Where to start if you need food, support or someone to talk to: 911, 2-1-1, the 9-8-8 crisis line and the Mercy Table."
+    },
+    {
+      "path": "/gallery",
+      "title": "Gallery | Home of Mercy Community Development",
+      "description": "Moments from the Mercy Table and community life at Home of Mercy in Brampton.",
+      "image": "https://images.pexels.com/photos/36624104/pexels-photo-36624104.jpeg"
+    },
+    {
+      "path": "/contact",
+      "title": "Contact Us | Home of Mercy Community Development",
+      "description": "Contact Home of Mercy about the Mercy Table, our programs, volunteering, donations or partnerships in Brampton."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy | Home of Mercy Community Development",
+      "description": "How Home of Mercy Community Development collects, uses and protects the information you share through this website."
+    }
+  ]
+}

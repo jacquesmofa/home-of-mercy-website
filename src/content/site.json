@@ -1,0 +1,45 @@
+{
+  "name": "Home of Mercy Community Development",
+  "short": "Home of Mercy",
+  "tagline": "An open door in Brampton: food, care and programs for every generation.",
+  "contact": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "socials": [
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-circle-fill"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "YouTube",
+      "url": "",
+      "icon": "ri-youtube-fill"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "icon": "ri-linkedin-box-fill"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "donate": {
+    "heading": "Keep the door open",
+    "text": "Your gift puts food on the Mercy Table, keeps our programs running and helps a neighbour take the next step.",
+    "link": "",
+    "linkLabel": "Donate online",
+    "fallback": "Online giving is being set up. To give food, essentials or funds, please contact us and we'll arrange it."
+  },
+  "subline": "Community Development"
+}

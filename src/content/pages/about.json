@@ -1,0 +1,53 @@
+{
+  "hero": {
+    "kicker": "About us",
+    "title": "A home with an open door.",
+    "text": "Home of Mercy Community Development exists so that no one in our community has to face hunger, loneliness or a new start alone.",
+    "image": "https://images.pexels.com/photos/4920883/pexels-photo-4920883.jpeg",
+    "imageAlt": "A group of women chatting and laughing over coffee"
+  },
+  "story": {
+    "heading": "Our story",
+    "paragraphs": [
+      "Home of Mercy began with a simple conviction: a community is only as strong as the welcome it offers. When people are met with mercy instead of judgement, they find the strength to take the next step.",
+      "Today that conviction shapes everything we do in Brampton: the Mercy Table food program, mentorship for youth, circles for women, company for seniors, wellness support, culture nights and a warm welcome for newcomers."
+    ]
+  },
+  "mission": {
+    "label": "Mission",
+    "text": "To meet urgent needs with dignity and to walk with people of every generation toward stability, belonging and opportunity."
+  },
+  "vision": {
+    "label": "Vision",
+    "text": "A community where every door is open: where everyone has enough to eat, someone to call and a place to belong."
+  },
+  "values": {
+    "heading": "What guides us",
+    "items": [
+      {
+        "icon": "ri-door-open-line",
+        "title": "Welcome",
+        "text": "Everyone who knocks is received with warmth."
+      },
+      {
+        "icon": "ri-hand-heart-line",
+        "title": "Mercy",
+        "text": "We give help the way we would want it for our own family."
+      },
+      {
+        "icon": "ri-group-line",
+        "title": "Every generation",
+        "text": "Youth, adults and elders all have a place at our table."
+      },
+      {
+        "icon": "ri-seedling-line",
+        "title": "Growth",
+        "text": "We meet today's need and build tomorrow's opportunity."
+      }
+    ]
+  },
+  "team": {
+    "heading": "Our people",
+    "text": "Our founder, staff, volunteers and board will be introduced here soon."
+  }
+}

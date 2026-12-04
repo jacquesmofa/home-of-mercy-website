@@ -1,0 +1,147 @@
+{
+  "hero": {
+    "kicker": "Programs",
+    "title": "Nine programs, one open door.",
+    "text": "Food is where we begin, but rarely where we end. Here is how Home of Mercy walks with every generation.",
+    "image": "https://images.pexels.com/photos/7219363/pexels-photo-7219363.jpeg",
+    "imageAlt": "Friends of many backgrounds celebrating together with a Canadian flag"
+  },
+  "items": [
+    {
+      "id": "mercy-table",
+      "icon": "ri-restaurant-2-line",
+      "title": "Mercy Table",
+      "area": "Food",
+      "text": "Groceries, fresh produce and warm community meals, shared with dignity.",
+      "points": [
+        "Grocery hampers",
+        "Warm community meals",
+        "Delivery for seniors"
+      ],
+      "image": "https://images.pexels.com/photos/6646981/pexels-photo-6646981.jpeg",
+      "imageAlt": "A smiling volunteer serving food at a community meal",
+      "link": "/mercy-table"
+    },
+    {
+      "id": "mercy-rising-youth",
+      "icon": "ri-rocket-2-line",
+      "title": "Mercy Rising Youth",
+      "area": "Youth",
+      "text": "Leadership, mentorship and a safe place to grow for young people aged 12 to 24.",
+      "points": [
+        "One-to-one mentors",
+        "Leadership and service projects",
+        "Homework and career help",
+        "Youth-led events"
+      ],
+      "image": "https://images.pexels.com/photos/7221514/pexels-photo-7221514.jpeg",
+      "imageAlt": "Three young men smiling together"
+    },
+    {
+      "id": "graceful-strength",
+      "icon": "ri-women-line",
+      "title": "Graceful Strength",
+      "area": "Women",
+      "text": "Confidence, enterprise and a circle of support for women at every stage of life.",
+      "points": [
+        "Women's circles",
+        "Small business and money skills",
+        "Career coaching",
+        "Support through hard seasons"
+      ],
+      "image": "https://images.pexels.com/photos/7490844/pexels-photo-7490844.jpeg",
+      "imageAlt": "Two women in a cheerful conversation at work"
+    },
+    {
+      "id": "mercy-women-in-tech",
+      "icon": "ri-computer-line",
+      "title": "Mercy Women in Tech",
+      "area": "Women in tech",
+      "text": "Digital skills and first steps into tech careers for women and girls.",
+      "points": [
+        "Computer and digital basics",
+        "Coding and design workshops",
+        "Mentors working in tech",
+        "Help with applications"
+      ],
+      "image": "https://images.pexels.com/photos/4353618/pexels-photo-4353618.jpeg",
+      "imageAlt": "Three women looking at a laptop together, amazed"
+    },
+    {
+      "id": "silver-mercy-connect",
+      "icon": "ri-user-heart-line",
+      "title": "Silver Mercy Connect",
+      "area": "Seniors",
+      "text": "Company, wellness and practical help so no senior in our community grows old alone.",
+      "points": [
+        "Friendly visits and calls",
+        "Seniors' socials and activities",
+        "Health and benefits information",
+        "Grocery delivery"
+      ],
+      "image": "https://images.pexels.com/photos/18429308/pexels-photo-18429308.jpeg",
+      "imageAlt": "Caregivers and seniors smiling together around a table"
+    },
+    {
+      "id": "hand-in-hand",
+      "icon": "ri-hand-heart-line",
+      "title": "Hand in Hand",
+      "area": "Generations",
+      "text": "Youth and seniors together: tech help one way, stories and life skills the other.",
+      "points": [
+        "Youth teach phones and computers",
+        "Elders share stories and skills",
+        "Shared meals",
+        "Friendships across generations"
+      ],
+      "image": "https://images.pexels.com/photos/7983576/pexels-photo-7983576.jpeg",
+      "imageAlt": "Seniors learning to use computers together in a class"
+    },
+    {
+      "id": "gentle-mercy-wellness",
+      "icon": "ri-mental-health-line",
+      "title": "Gentle Mercy Wellness",
+      "area": "Mental health",
+      "text": "A quiet, judgement-free place to talk, with referrals to professional help when needed.",
+      "points": [
+        "Wellness circles",
+        "One-to-one conversations",
+        "Referrals to counsellors and crisis lines",
+        "Stress and self-care workshops"
+      ],
+      "image": "https://images.pexels.com/photos/8493480/pexels-photo-8493480.jpeg",
+      "imageAlt": "Two women sitting together in a calm, caring conversation"
+    },
+    {
+      "id": "brampton-nights-of-culture",
+      "icon": "ri-music-2-line",
+      "title": "Brampton Nights of Culture",
+      "area": "Culture",
+      "text": "Food, music and stories from the many cultures that make Brampton home.",
+      "points": [
+        "Music and dance nights",
+        "Food from our neighbours' kitchens",
+        "Youth performances",
+        "Open to the whole community"
+      ],
+      "image": "https://images.pexels.com/photos/7219363/pexels-photo-7219363.jpeg",
+      "imageAlt": "Friends of many backgrounds celebrating together with a Canadian flag"
+    },
+    {
+      "id": "open-door-welcome",
+      "icon": "ri-door-open-line",
+      "title": "Open Door Welcome",
+      "area": "Newcomers",
+      "text": "A warm first stop for newcomers settling into life in Brampton and Canada.",
+      "points": [
+        "Settlement information and referrals",
+        "Help with forms and services",
+        "Language and job-search connections",
+        "A community to belong to"
+      ],
+      "image": "https://images.pexels.com/photos/7144700/pexels-photo-7144700.jpeg",
+      "imageAlt": "Two children proudly holding a Canadian flag"
+    }
+  ],
+  "note": "Not sure which program you need? Contact us and we'll help you find the right door. Schedules are shared here once confirmed."
+}

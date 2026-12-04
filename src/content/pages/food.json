@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "kicker": "Mercy Table",
+    "title": "Pull up a chair. There's enough.",
+    "text": "Our food program shares groceries, fresh produce and warm community meals with neighbours across Brampton.",
+    "image": "https://images.pexels.com/photos/6646987/pexels-photo-6646987.jpeg",
+    "imageAlt": "A smiling volunteer ladling soup at a community meal"
+  },
+  "receive": {
+    "heading": "What you'll receive",
+    "items": [
+      {
+        "icon": "ri-shopping-bag-3-line",
+        "title": "Grocery hamper",
+        "text": "Staples like rice, pasta, canned protein and cereal, with fresh produce when available."
+      },
+      {
+        "icon": "ri-leaf-line",
+        "title": "Fresh food",
+        "text": "Fruit, vegetables and bread from donations and local partners."
+      },
+      {
+        "icon": "ri-home-smile-line",
+        "title": "Pantry essentials",
+        "text": "Toiletries, baby items and household basics."
+      },
+      {
+        "icon": "ri-gift-2-line",
+        "title": "Seasonal hampers",
+        "text": "Special hampers for holidays and the winter months."
+      }
+    ]
+  },
+  "visit": {
+    "heading": "Your first visit",
+    "steps": [
+      {
+        "title": "Reach out",
+        "text": "Contact us or come by during Mercy Table hours. Hours are shared here and by phone once confirmed."
+      },
+      {
+        "title": "A warm welcome",
+        "text": "A volunteer greets you and asks a few simple questions so we can help well."
+      },
+      {
+        "title": "Choose and go",
+        "text": "Receive your hamper and pick from the pantry shelves. Come back whenever you need us."
+      }
+    ],
+    "note": "Everything you share stays private. No one is turned away for lack of documents."
+  },
+  "seniors": {
+    "heading": "Can't come in?",
+    "text": "Seniors and people with limited mobility can ask for a grocery delivery. Contact us and we'll arrange it.",
+    "image": "https://images.pexels.com/photos/6646923/pexels-photo-6646923.jpeg",
+    "imageAlt": "Volunteers handing out food and drinks to neighbours"
+  },
+  "donate": {
+    "heading": "Most needed right now",
+    "items": [
+      "Canned fish, chicken and beans",
+      "Rice, pasta and oats",
+      "Cooking oil and spices",
+      "Baby food, diapers and formula",
+      "Toiletries and menstrual products",
+      "Warm socks, hats and gloves (winter)"
+    ],
+    "text": "Please make sure food is unopened and within its date. Contact us to arrange a drop-off or to host a food drive."
+  },
+  "photos": [
+    {
+      "src": "https://images.pexels.com/photos/6995247/pexels-photo-6995247.jpeg",
+      "alt": "Volunteers preparing food packs"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6646981/pexels-photo-6646981.jpeg",
+      "alt": "A volunteer serving food with a smile"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6995301/pexels-photo-6995301.jpeg",
+      "alt": "A meal handed across the table"
+    }
+  ]
+}

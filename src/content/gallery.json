@@ -1,0 +1,63 @@
+{
+  "note": "Photos shown are illustrative stock photos until our own are added.",
+  "albums": [
+    {
+      "slug": "mercy-table",
+      "title": "Mercy Table",
+      "description": "Meals, groceries and neighbours serving neighbours.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/6646987/pexels-photo-6646987.jpeg",
+          "alt": "A volunteer ladling soup"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6646923/pexels-photo-6646923.jpeg",
+          "alt": "Volunteers handing out food and drinks"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6995247/pexels-photo-6995247.jpeg",
+          "alt": "Volunteers preparing food packs"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6995301/pexels-photo-6995301.jpeg",
+          "alt": "A meal handed across the table"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6646981/pexels-photo-6646981.jpeg",
+          "alt": "A volunteer serving food with a smile"
+        }
+      ]
+    },
+    {
+      "slug": "community-life",
+      "title": "Community life",
+      "description": "Culture nights, women's circles, seniors and youth.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/36624104/pexels-photo-36624104.jpeg",
+          "alt": "A community festival on a city square"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7219366/pexels-photo-7219366.jpeg",
+          "alt": "Friends taking a joyful selfie with a Canadian flag"
+        },
+        {
+          "src": "https://images.pexels.com/photos/12086683/pexels-photo-12086683.jpeg",
+          "alt": "Senior women enjoying a dance class"
+        },
+        {
+          "src": "https://images.pexels.com/photos/36765281/pexels-photo-36765281.jpeg",
+          "alt": "Two friends laughing over coffee in winter scarves"
+        },
+        {
+          "src": "https://images.pexels.com/photos/8382222/pexels-photo-8382222.jpeg",
+          "alt": "Two young artists painting together"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7220865/pexels-photo-7220865.jpeg",
+          "alt": "Friends sharing a festive meal"
+        }
+      ]
+    }
+  ]
+}
