@@ -24,7 +24,7 @@ collections:
           - name: "note"
             label: "Small note"
             required: false
-            widget: "text"
+            widget: "string"
           - name: "albums"
             label: "Albums"
             required: false
@@ -337,7 +337,7 @@ collections:
           - name: "note"
             label: "Small note"
             required: false
-            widget: "text"
+            widget: "string"
       - name: "help"
         label: "Get help page (emergency and support lines)"
         file: "src/content/pages/help.json"
@@ -511,7 +511,7 @@ collections:
               - name: "fallback"
                 label: "Fallback"
                 required: false
-                widget: "text"
+                widget: "string"
           - name: "subline"
             label: "Subline"
             required: false
@@ -1164,7 +1164,7 @@ collections:
               - name: "none"
                 label: "None"
                 required: false
-                widget: "text"
+                widget: "string"
           - name: "form"
             label: "Form"
             required: false
