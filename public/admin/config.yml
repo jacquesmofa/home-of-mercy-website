@@ -24,7 +24,7 @@ collections:
           - name: "note"
             label: "Small note"
             required: false
-            widget: "string"
+            widget: "text"
           - name: "albums"
             label: "Albums"
             required: false
@@ -48,7 +48,6 @@ collections:
                 label: "Photos"
                 required: false
                 widget: "list"
-                summary: "{{fields.alt}}"
                 fields:
                   - name: "src"
                     label: "Photo"
@@ -57,7 +56,7 @@ collections:
                   - name: "alt"
                     label: "Photo description"
                     required: false
-                    widget: "string"
+                    widget: "text"
       - name: "food"
         label: "Mercy Table (food program) page"
         file: "src/content/pages/food.json"
@@ -188,6 +187,59 @@ collections:
                 label: "Text"
                 required: false
                 widget: "text"
+          - name: "partners"
+            label: "Partners section"
+            required: false
+            widget: "object"
+            fields:
+              - name: "kicker"
+                label: "Small label above the heading"
+                required: false
+                widget: "string"
+              - name: "heading"
+                label: "Heading"
+                required: false
+                widget: "string"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "text"
+              - name: "featured"
+                label: "Large photos"
+                required: false
+                widget: "list"
+                summary: "{{fields.caption}}"
+                fields:
+                  - name: "src"
+                    label: "Photo"
+                    required: false
+                    widget: "image"
+                  - name: "alt"
+                    label: "Photo description"
+                    required: false
+                    widget: "text"
+                  - name: "caption"
+                    label: "Caption shown under the photo"
+                    required: false
+                    widget: "string"
+              - name: "items"
+                label: "Items"
+                required: false
+                widget: "list"
+                summary: "{{fields.alt}}"
+                fields:
+                  - name: "src"
+                    label: "Photo"
+                    required: false
+                    widget: "image"
+                  - name: "alt"
+                    label: "Photo description"
+                    required: false
+                    widget: "string"
+                  - name: "caption"
+                    label: "Caption shown under the photo"
+                    required: false
+                    widget: "string"
           - name: "photos"
             label: "Photos"
             required: false

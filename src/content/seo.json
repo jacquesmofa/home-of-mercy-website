@@ -18,19 +18,19 @@
       "path": "/about",
       "title": "About Us | Home of Mercy Community Development",
       "description": "Who we are: a Brampton community organization with an open door for families, youth, women, seniors and newcomers.",
-      "image": "https://images.pexels.com/photos/4920883/pexels-photo-4920883.jpeg"
+      "image": "https://images.pexels.com/photos/1181370/pexels-photo-1181370.jpeg"
     },
     {
       "path": "/programs",
       "title": "Programs | Mercy Table, Youth, Women, Seniors | Home of Mercy",
       "description": "Nine programs: Mercy Table, Mercy Rising Youth, Graceful Strength, Mercy Women in Tech, Silver Mercy Connect, Hand in Hand and more.",
-      "image": "https://images.pexels.com/photos/7219363/pexels-photo-7219363.jpeg"
+      "image": "https://images.pexels.com/photos/9706067/pexels-photo-9706067.jpeg"
     },
     {
       "path": "/mercy-table",
       "title": "Mercy Table: Food Program in Brampton | Home of Mercy",
       "description": "Groceries, fresh produce and warm community meals shared with dignity. How to get food and how to help stock the Mercy Table.",
-      "image": "https://images.pexels.com/photos/6646987/pexels-photo-6646987.jpeg"
+      "image": "/media/partners/food-distribution-line.jpg"
     },
     {
       "path": "/get-involved",
@@ -47,7 +47,7 @@
       "path": "/gallery",
       "title": "Gallery | Home of Mercy Community Development",
       "description": "Moments from the Mercy Table and community life at Home of Mercy in Brampton.",
-      "image": "https://images.pexels.com/photos/36624104/pexels-photo-36624104.jpeg"
+      "image": "https://images.pexels.com/photos/6691249/pexels-photo-6691249.jpeg"
     },
     {
       "path": "/contact",

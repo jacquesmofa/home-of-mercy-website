@@ -36,9 +36,9 @@
   "food": {
     "kicker": "Mercy Table",
     "heading": "A seat at the table for everyone.",
-    "text": "Our food program shares groceries, fresh produce and warm meals with families, seniors and newcomers across Brampton, with no questions that take away anyone's dignity.",
-    "image": "https://images.pexels.com/photos/6995301/pexels-photo-6995301.jpeg",
-    "imageAlt": "A volunteer handing a meal to a neighbour at a community food table",
+    "text": "Our food program shares groceries, fresh produce and warm meals with families, seniors and newcomers across Brampton, with no questions that take away anyone's dignity. We do it together with our partners, CAWAP and Sai Dham Food Bank.",
+    "image": "/media/partners/sai-dham-truck.jpg",
+    "imageAlt": "Sai Dham Food Bank distributing to Home of Mercy",
     "points": [
       "Grocery hampers with staples and fresh food",
       "Warm community meals",

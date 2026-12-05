@@ -3,8 +3,8 @@
     "kicker": "Programs",
     "title": "Nine programs, one open door.",
     "text": "Food is where we begin, but rarely where we end. Here is how Home of Mercy walks with every generation.",
-    "image": "https://images.pexels.com/photos/7219363/pexels-photo-7219363.jpeg",
-    "imageAlt": "Friends of many backgrounds celebrating together with a Canadian flag"
+    "image": "https://images.pexels.com/photos/9706067/pexels-photo-9706067.jpeg",
+    "imageAlt": "A Black family celebrating their heritage together"
   },
   "items": [
     {
@@ -18,8 +18,8 @@
         "Warm community meals",
         "Delivery for seniors"
       ],
-      "image": "https://images.pexels.com/photos/6646981/pexels-photo-6646981.jpeg",
-      "imageAlt": "A smiling volunteer serving food at a community meal",
+      "image": "/media/partners/hot-meals.jpg",
+      "imageAlt": "Trays of rice, stew and grilled fish ready to serve",
       "link": "/mercy-table"
     },
     {
@@ -34,8 +34,8 @@
         "Homework and career help",
         "Youth-led events"
       ],
-      "image": "https://images.pexels.com/photos/7221514/pexels-photo-7221514.jpeg",
-      "imageAlt": "Three young men smiling together"
+      "image": "https://images.pexels.com/photos/1436623/pexels-photo-1436623.jpeg",
+      "imageAlt": "A group of Black teenagers smiling together"
     },
     {
       "id": "graceful-strength",
@@ -64,8 +64,8 @@
         "Mentors working in tech",
         "Help with applications"
       ],
-      "image": "https://images.pexels.com/photos/4353618/pexels-photo-4353618.jpeg",
-      "imageAlt": "Three women looking at a laptop together, amazed"
+      "image": "https://images.pexels.com/photos/12902899/pexels-photo-12902899.jpeg",
+      "imageAlt": "Young Black women learning digital skills on laptops"
     },
     {
       "id": "silver-mercy-connect",
@@ -79,8 +79,8 @@
         "Health and benefits information",
         "Grocery delivery"
       ],
-      "image": "https://images.pexels.com/photos/18429308/pexels-photo-18429308.jpeg",
-      "imageAlt": "Caregivers and seniors smiling together around a table"
+      "image": "https://images.pexels.com/photos/8201170/pexels-photo-8201170.jpeg",
+      "imageAlt": "A Black senior smiling at home"
     },
     {
       "id": "hand-in-hand",
@@ -94,8 +94,8 @@
         "Shared meals",
         "Friendships across generations"
       ],
-      "image": "https://images.pexels.com/photos/7983576/pexels-photo-7983576.jpeg",
-      "imageAlt": "Seniors learning to use computers together in a class"
+      "image": "https://images.pexels.com/photos/5647209/pexels-photo-5647209.jpeg",
+      "imageAlt": "A Black senior learning to use a computer"
     },
     {
       "id": "gentle-mercy-wellness",
@@ -124,8 +124,8 @@
         "Youth performances",
         "Open to the whole community"
       ],
-      "image": "https://images.pexels.com/photos/7219363/pexels-photo-7219363.jpeg",
-      "imageAlt": "Friends of many backgrounds celebrating together with a Canadian flag"
+      "image": "https://images.pexels.com/photos/9706067/pexels-photo-9706067.jpeg",
+      "imageAlt": "A Black family celebrating their heritage together"
     },
     {
       "id": "open-door-welcome",
@@ -139,8 +139,8 @@
         "Language and job-search connections",
         "A community to belong to"
       ],
-      "image": "https://images.pexels.com/photos/7144700/pexels-photo-7144700.jpeg",
-      "imageAlt": "Two children proudly holding a Canadian flag"
+      "image": "https://images.pexels.com/photos/6192016/pexels-photo-6192016.jpeg",
+      "imageAlt": "A Black family spending time together at home"
     }
   ],
   "note": "Not sure which program you need? Contact us and we'll help you find the right door. Schedules are shared here once confirmed."

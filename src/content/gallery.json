@@ -1,30 +1,97 @@
 {
-  "note": "Photos shown are illustrative stock photos until our own are added.",
+  "note": "Real photos from our partners and distribution days. Some program photos are illustrative stock photos.",
   "albums": [
+    {
+      "slug": "partners",
+      "title": "With our partners",
+      "description": "Home of Mercy with CAWAP and Sai Dham Food Bank: walks, deliveries and distribution days.",
+      "photos": [
+        {
+          "src": "/media/partners/sai-dham-walk-team.jpg",
+          "alt": "A walk to stop hunger with our partners, Sai Dham Food Bank and CAWAP. Home of Mercy, CAWAP and Sai Dham Food Bank members standing together on a park lawn at a charity walk."
+        },
+        {
+          "src": "/media/partners/sai-dham-truck.jpg",
+          "alt": "Sai Dham Food Bank distributing to Home of Mercy. Neighbours gathered beside the Sai Dham Food Bank truck during a food distribution."
+        },
+        {
+          "src": "/media/partners/walk-to-stop-hunger.jpg",
+          "alt": "Walking together to stop hunger. Walkers cheering at the start of a charity walk in a park."
+        },
+        {
+          "src": "/media/partners/food-distribution-line.jpg",
+          "alt": "Families receiving groceries on a distribution day. Families waiting their turn at an outdoor food distribution."
+        },
+        {
+          "src": "/media/partners/community-gathering.jpg",
+          "alt": "Neighbours gathered for a community session. Community members seated together at an information session."
+        },
+        {
+          "src": "/media/partners/fresh-produce.jpg",
+          "alt": "Fresh produce sorted and ready for families. Crates of tomatoes, oranges and peppers ready to be shared."
+        },
+        {
+          "src": "/media/partners/grocery-boxes.jpg",
+          "alt": "Grocery boxes packed by volunteers. Boxes of groceries and peppers packed on a table."
+        },
+        {
+          "src": "/media/partners/hot-meals.jpg",
+          "alt": "Hot meals prepared for the community. Trays of rice, stew and grilled fish ready to serve."
+        },
+        {
+          "src": "/media/partners/baked-goods.jpg",
+          "alt": "Bread and baked goods for families. Trays of packaged bread and baked goods."
+        },
+        {
+          "src": "/media/partners/fresh-greens.jpg",
+          "alt": "Fresh greens for the week. Bundles of fresh leafy greens."
+        },
+        {
+          "src": "/media/partners/pantry-tables.jpg",
+          "alt": "The pantry set up for a distribution day. Tables of produce and groceries set up in a food bank hall."
+        },
+        {
+          "src": "/media/partners/warehouse-stock.jpg",
+          "alt": "Donated food arriving at the warehouse. Pallets of donated food stacked in a warehouse."
+        },
+        {
+          "src": "/media/partners/warehouse-loading.jpg",
+          "alt": "Volunteers moving produce for distribution. A volunteer moving a pallet of produce in a warehouse."
+        },
+        {
+          "src": "/media/partners/pallet-delivery.jpg",
+          "alt": "A new delivery ready to unpack. A wrapped pallet of food boxes."
+        }
+      ]
+    },
     {
       "slug": "mercy-table",
       "title": "Mercy Table",
-      "description": "Meals, groceries and neighbours serving neighbours.",
+      "description": "Groceries, produce and hot meals shared with neighbours.",
       "photos": [
         {
-          "src": "https://images.pexels.com/photos/6646987/pexels-photo-6646987.jpeg",
-          "alt": "A volunteer ladling soup"
+          "src": "/media/partners/fresh-produce.jpg",
+          "alt": "Crates of tomatoes, oranges and peppers ready to be shared"
         },
         {
-          "src": "https://images.pexels.com/photos/6646923/pexels-photo-6646923.jpeg",
-          "alt": "Volunteers handing out food and drinks"
+          "src": "/media/partners/grocery-boxes.jpg",
+          "alt": "Boxes of groceries and peppers packed on a table"
         },
         {
-          "src": "https://images.pexels.com/photos/6995247/pexels-photo-6995247.jpeg",
-          "alt": "Volunteers preparing food packs"
+          "src": "/media/partners/hot-meals.jpg",
+          "alt": "Trays of rice, stew and grilled fish ready to serve"
         },
         {
-          "src": "https://images.pexels.com/photos/6995301/pexels-photo-6995301.jpeg",
-          "alt": "A meal handed across the table"
+          "src": "/media/partners/baked-goods.jpg",
+          "alt": "Trays of packaged bread and baked goods"
         },
         {
-          "src": "https://images.pexels.com/photos/6646981/pexels-photo-6646981.jpeg",
-          "alt": "A volunteer serving food with a smile"
+          "src": "/media/partners/fresh-greens.jpg",
+          "alt": "Bundles of fresh leafy greens"
+        },
+        {
+          "src": "/media/partners/pantry-tables.jpg",
+          "alt": "Tables of produce and groceries set up in a food bank hall"
         }
       ]
     },
@@ -34,16 +101,16 @@
       "description": "Culture nights, women's circles, seniors and youth.",
       "photos": [
         {
-          "src": "https://images.pexels.com/photos/36624104/pexels-photo-36624104.jpeg",
-          "alt": "A community festival on a city square"
+          "src": "https://images.pexels.com/photos/6691249/pexels-photo-6691249.jpeg",
+          "alt": "A Black family celebrating their heritage together"
         },
         {
-          "src": "https://images.pexels.com/photos/7219366/pexels-photo-7219366.jpeg",
-          "alt": "Friends taking a joyful selfie with a Canadian flag"
+          "src": "https://images.pexels.com/photos/9705854/pexels-photo-9705854.jpeg",
+          "alt": "Black friends celebrating together"
         },
         {
-          "src": "https://images.pexels.com/photos/12086683/pexels-photo-12086683.jpeg",
-          "alt": "Senior women enjoying a dance class"
+          "src": "https://images.pexels.com/photos/6519093/pexels-photo-6519093.jpeg",
+          "alt": "Black friends celebrating together"
         },
         {
           "src": "https://images.pexels.com/photos/36765281/pexels-photo-36765281.jpeg",
@@ -51,11 +118,11 @@
         },
         {
           "src": "https://images.pexels.com/photos/8382222/pexels-photo-8382222.jpeg",
-          "alt": "Two young artists painting together"
+          "alt": "A Black family sharing a meal together"
         },
         {
-          "src": "https://images.pexels.com/photos/7220865/pexels-photo-7220865.jpeg",
-          "alt": "Friends sharing a festive meal"
+          "src": "https://images.pexels.com/photos/4262004/pexels-photo-4262004.jpeg",
+          "alt": "A Black family sharing a meal together"
         }
       ]
     }

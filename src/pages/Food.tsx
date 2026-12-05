@@ -64,6 +64,37 @@ export default function Food() {
           </div>
         </div>
       </section>
+      <section className="bg-porcelain-2 py-24" aria-labelledby="partners-heading">
+        <div className="wrap">
+          <div className="max-w-3xl" data-reveal>
+            <Kicker>{f.partners.kicker}</Kicker>
+            <h2 id="partners-heading" className="mt-5 text-[clamp(2.2rem,4.6vw,3.4rem)]">{f.partners.heading}</h2>
+            <p className="mt-5 text-lg text-slate">{f.partners.text}</p>
+          </div>
+          <div className="mt-12 grid gap-6 md:grid-cols-2">
+            {f.partners.featured.map((p, i) => (
+              <figure key={p.src} className="m-0" data-reveal data-reveal-delay={String(i + 1)}>
+                <div className="door-sm aspect-[16/10] overflow-hidden bg-cobalt-pale">
+                  <Img src={p.src} alt={p.alt} width={1200} sizes="(min-width: 768px) 45vw, 92vw" className="h-full w-full object-cover" />
+                </div>
+                <figcaption className="mt-4 flex items-start gap-3 text-lg font-semibold text-ink"><span className="plate shrink-0">No. {String(i + 1).padStart(2, '0')}</span>{p.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <ul className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {f.partners.items.map((p) => (
+              <li key={p.src}>
+                <figure className="m-0">
+                  <div className="aspect-[4/3] overflow-hidden rounded-xl bg-cobalt-pale">
+                    <Img src={p.src.replace(/\.jpg$/, '-800.jpg')} alt={p.alt} width={600} sizes="(min-width: 1024px) 22vw, 45vw" className="h-full w-full object-cover" />
+                  </div>
+                  <figcaption className="mt-2 text-sm text-slate">{p.caption}</figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <section className="bg-porcelain pb-24">
         <div className="wrap grid grid-cols-3 items-end gap-4">
           {f.photos.map((p, i) => (
